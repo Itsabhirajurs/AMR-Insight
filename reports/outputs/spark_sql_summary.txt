@@ -1,0 +1,163 @@
+AMR-INSIGHT SPARK SQL ANALYSIS
+=======================================================
+Input: data/processed/amr_records.parquet
+Analyzed records: 134,936
+
+
+1. OVERALL DATASET SUMMARY
+---------------------------------------------
+134936 | 32425 | 433 | 701 | 30
+
+2. TOP 15 AMR GENES
+---------------------------------------------
+mdsB | 31115 | 29960
+mdsA | 30988 | 29974
+tet(A) | 5506 | 2687
+aph(3'')-Ib | 5137 | 2489
+aph(6)-Id | 5049 | 2462
+sul2 | 4201 | 1998
+sul1 | 3733 | 1869
+fosA7 | 3278 | 1640
+blaTEM-1 | 3273 | 1662
+tet(B) | 2587 | 1288
+aadA1 | 2580 | 1208
+floR | 2334 | 1157
+aph(3')-Ia | 1354 | 676
+qnrB19 | 1221 | 611
+aadA2 | 1197 | 594
+
+3. TOP 15 BACTERIAL SPECIES
+---------------------------------------------
+Salmonella enterica | 69347 | 21238
+Salmonella enterica subsp. enterica serovar Infantis | 8334 | 885
+Acinetobacter baumannii | 5580 | 216
+Salmonella enterica subsp. enterica serovar Kentucky | 4036 | 647
+Salmonella enterica subsp. enterica serovar Typhimurium | 3105 | 517
+Staphylococcus aureus | 3079 | 252
+Salmonella enterica subsp. enterica serovar Montevideo | 2904 | 670
+Salmonella enterica subsp. enterica serovar Typhi | 2713 | 222
+Salmonella enterica subsp. enterica serovar Enteritidis | 2690 | 994
+Salmonella enterica subsp. enterica serovar Schwarzengrund | 1905 | 369
+Salmonella enterica subsp. enterica serovar 4,[5],12:i:- | 1484 | 116
+Salmonella enterica subsp. enterica | 1223 | 304
+Enterobacter hormaechei | 1106 | 52
+Salmonella enterica subsp. enterica serovar Reading | 1076 | 209
+Salmonella enterica subsp. enterica serovar Heidelberg | 1033 | 140
+
+4. ANTIMICROBIAL CLASS DISTRIBUTION
+---------------------------------------------
+EFFLUX | 62841 | 30405
+AMINOGLYCOSIDE | 20408 | 4532
+BETA-LACTAM | 12126 | 4265
+TETRACYCLINE | 10342 | 4760
+SULFONAMIDE | 8312 | 3554
+FOSFOMYCIN | 5883 | 3177
+PHENICOL | 4502 | 2164
+TRIMETHOPRIM | 3277 | 1746
+QUINOLONE | 2296 | 1166
+MACROLIDE | 1224 | 635
+GLYCOPEPTIDE | 563 | 83
+PHENICOL/QUINOLONE | 439 | 239
+LINCOSAMIDE | 439 | 231
+MACROLIDE/STREPTOGRAMIN | 376 | 201
+COLISTIN | 293 | 127
+BLEOMYCIN | 272 | 148
+RIFAMYCIN | 247 | 145
+LINCOSAMIDE/MACROLIDE/STREPTOGRAMIN | 209 | 116
+STREPTOTHRICIN | 174 | 114
+AMINOGLYCOSIDE/QUINOLONE | 156 | 84
+STREPTOGRAMIN | 135 | 113
+LINCOSAMIDE/OXAZOLIDINONE/PHENICOL/PLEUROMUTILIN/STREPTOGRAMIN | 106 | 53
+LINCOSAMIDE/STREPTOGRAMIN | 101 | 61
+LINCOSAMIDE/PLEUROMUTILIN/STREPTOGRAMIN | 97 | 95
+LINCOSAMIDE/MACROLIDE | 49 | 26
+NITROIMIDAZOLE | 46 | 45
+FUSIDIC ACID | 13 | 7
+QUATERNARY AMMONIUM | 4 | 2
+IONOPHORE | 4 | 2
+OXAZOLIDINONE/PHENICOL | 2 | 2
+
+5. TOP 15 REPORTED LOCATIONS
+---------------------------------------------
+USA | 63724 | 20053
+United Kingdom: United Kingdom | 8544 | 1732
+Canada | 4946 | 1271
+Australia | 3400 | 865
+missing: data agreement established pre-2023 | 3111 | 104
+Australia: Melbourne | 3083 | 251
+USA:TX | 2611 | 546
+USA:NC | 2050 | 319
+USA:CA | 1843 | 369
+USA:GA | 1742 | 260
+USA:AR | 1382 | 197
+USA:NY | 1177 | 163
+Chile | 1093 | 268
+Mexico | 1037 | 135
+Ireland | 897 | 140
+
+6. COLLECTION YEAR DISTRIBUTION
+---------------------------------------------
+1900.0 | 6 | 2
+1905.0 | 2 | 1
+1946.0 | 2 | 1
+1951.0 | 2 | 1
+1955.0 | 24 | 3
+1957.0 | 6 | 1
+1958.0 | 1 | 1
+1961.0 | 5 | 1
+1962.0 | 5 | 1
+1964.0 | 5 | 1
+1967.0 | 2 | 1
+1968.0 | 11 | 3
+1969.0 | 10 | 2
+1970.0 | 15 | 3
+1971.0 | 5 | 1
+1973.0 | 31 | 3
+1975.0 | 15 | 3
+1976.0 | 23 | 3
+1977.0 | 16 | 2
+1978.0 | 8 | 3
+1979.0 | 24 | 2
+1980.0 | 18 | 6
+1981.0 | 13 | 2
+1982.0 | 36 | 7
+1983.0 | 56 | 7
+1986.0 | 4 | 2
+1987.0 | 29 | 11
+1988.0 | 40 | 9
+1990.0 | 117 | 12
+1991.0 | 15 | 4
+1992.0 | 15 | 5
+1993.0 | 19 | 10
+1994.0 | 8 | 3
+1995.0 | 9 | 3
+1996.0 | 15 | 5
+1997.0 | 8 | 2
+1998.0 | 29 | 5
+1999.0 | 38 | 8
+2000.0 | 77 | 15
+2001.0 | 48 | 11
+2002.0 | 73 | 19
+2003.0 | 86 | 25
+2004.0 | 122 | 27
+2005.0 | 126 | 36
+2006.0 | 158 | 35
+2007.0 | 80 | 32
+2008.0 | 279 | 43
+2009.0 | 288 | 70
+2010.0 | 500 | 108
+2011.0 | 553 | 116
+2012.0 | 877 | 205
+2013.0 | 1422 | 221
+2014.0 | 1798 | 394
+2015.0 | 2087 | 395
+2016.0 | 4539 | 1086
+2017.0 | 4336 | 982
+2018.0 | 7787 | 1849
+2019.0 | 8798 | 2783
+2020.0 | 10674 | 3588
+2021.0 | 33597 | 8169
+2022.0 | 41407 | 9921
+2023.0 | 1152 | 188
+2024.0 | 285 | 63
+2025.0 | 6292 | 709

@@ -1,0 +1,98 @@
+AMR-INSIGHT RDD MAPREDUCE ANALYSIS
+=======================================================
+Input: data/processed/amr_records.parquet
+Original records: 135,000
+Unique records: 134,936
+Exact duplicates excluded: 64
+
+1. TOP AMR GENES
+----------------------------------------
+mdsB: 31,115
+mdsA: 30,988
+tet(A): 5,506
+aph(3'')-Ib: 5,137
+aph(6)-Id: 5,049
+sul2: 4,201
+sul1: 3,733
+fosA7: 3,278
+blaTEM-1: 3,273
+tet(B): 2,587
+aadA1: 2,580
+floR: 2,334
+aph(3')-Ia: 1,354
+qnrB19: 1,221
+aadA2: 1,197
+aph(4)-Ia: 1,054
+aac(3)-IVa: 1,038
+dfrA14: 908
+blaCMY-2: 750
+blaR1: 682
+
+2. TOP BACTERIAL SPECIES
+----------------------------------------
+Salmonella enterica: 69,347
+Salmonella enterica subsp. enterica serovar Infantis: 8,334
+Acinetobacter baumannii: 5,580
+Salmonella enterica subsp. enterica serovar Kentucky: 4,036
+Salmonella enterica subsp. enterica serovar Typhimurium: 3,105
+Staphylococcus aureus: 3,079
+Salmonella enterica subsp. enterica serovar Montevideo: 2,904
+Salmonella enterica subsp. enterica serovar Typhi: 2,713
+Salmonella enterica subsp. enterica serovar Enteritidis: 2,690
+Salmonella enterica subsp. enterica serovar Schwarzengrund: 1,905
+Salmonella enterica subsp. enterica serovar 4,[5],12:i:-: 1,484
+Salmonella enterica subsp. enterica: 1,223
+Enterobacter hormaechei: 1,106
+Salmonella enterica subsp. enterica serovar Reading: 1,076
+Salmonella enterica subsp. enterica serovar Heidelberg: 1,033
+Salmonella enterica subsp. enterica serovar Agona: 913
+Campylobacter jejuni: 884
+Clostridioides difficile: 807
+Salmonella enterica subsp. enterica serovar Dublin: 734
+Salmonella enterica subsp. enterica serovar Anatum: 726
+
+3. ANTIMICROBIAL CLASS DISTRIBUTION
+----------------------------------------
+EFFLUX: 62,841
+AMINOGLYCOSIDE: 20,408
+BETA-LACTAM: 12,126
+TETRACYCLINE: 10,342
+SULFONAMIDE: 8,312
+FOSFOMYCIN: 5,883
+PHENICOL: 4,502
+TRIMETHOPRIM: 3,277
+QUINOLONE: 2,296
+MACROLIDE: 1,224
+GLYCOPEPTIDE: 563
+LINCOSAMIDE: 439
+PHENICOL/QUINOLONE: 439
+MACROLIDE/STREPTOGRAMIN: 376
+COLISTIN: 293
+BLEOMYCIN: 272
+RIFAMYCIN: 247
+LINCOSAMIDE/MACROLIDE/STREPTOGRAMIN: 209
+STREPTOTHRICIN: 174
+AMINOGLYCOSIDE/QUINOLONE: 156
+
+4. UNIQUE BIOSAMPLES PER GENE
+----------------------------------------
+mdsA: 29,974
+mdsB: 29,960
+tet(A): 2,687
+aph(3'')-Ib: 2,489
+aph(6)-Id: 2,462
+sul2: 1,998
+sul1: 1,869
+blaTEM-1: 1,662
+fosA7: 1,640
+tet(B): 1,288
+aadA1: 1,208
+floR: 1,157
+aph(3')-Ia: 676
+qnrB19: 611
+aadA2: 594
+aph(4)-Ia: 518
+aac(3)-IVa: 516
+dfrA14: 458
+dfrA51: 390
+blaCMY-2: 383

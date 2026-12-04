@@ -1,0 +1,32 @@
+name: amr-hive
+
+services:
+  hive-server:
+    image: apache/hive:4.2.1
+    container_name: amr-hiveserver2
+    hostname: hiveserver2
+
+    ports:
+      - "10000:10000"
+      - "10002:10002"
+
+    environment:
+      SERVICE_NAME: hiveserver2
+      HIVE_CUSTOM_CONF_DIR: /hive_custom_conf
+
+    volumes:
+      - ./conf:/hive_custom_conf:ro
+      - hive_data:/opt/hive/data
+
+    networks:
+      - hdfs-network
+
+    restart: unless-stopped
+
+volumes:
+  hive_data:
+
+networks:
+  hdfs-network:
+    external: true
+    name: amr-hdfs_default
