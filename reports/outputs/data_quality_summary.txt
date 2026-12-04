@@ -1,0 +1,33 @@
+AMR-INSIGHT DATA QUALITY REPORT
+=======================================================
+Input file: data/raw/microbigge_amr_135k.csv
+Output file: data/processed/amr_records.parquet
+
+DATASET STATISTICS
+----------------------------------------
+total_records: 135,000
+unique_biosamples: 32,425
+unique_targets: 32,429
+unique_species: 433
+unique_gene_symbols: 701
+unique_amr_classes: 30
+
+Exact duplicate rows: 64
+
+MISSING VALUE ANALYSIS
+----------------------------------------
+biosample_acc: 10 (0.01%)
+protein_acc: 4,550 (3.37%)
+geo_loc_name: 3,568 (2.64%)
+isolation_source: 67,831 (50.25%)
+epi_type: 6,103 (4.52%)
+host: 93,151 (69.00%)
+strain: 11,968 (8.87%)
+serovar: 88,387 (65.47%)
+collection_date: 6,815 (5.05%)
+
+PARQUET VALIDATION
+----------------------------------------
+Saved records: 135,000
+Parquet size: 4.56 MB
+Validation: PASSED
