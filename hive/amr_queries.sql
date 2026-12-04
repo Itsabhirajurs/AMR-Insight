@@ -1,0 +1,8 @@
+-- Spark SQL / Hive-style analytical queries.
+-- Replace placeholder table and column names after the source schema is verified.
+-- CREATE DATABASE IF NOT EXISTS amr_insight;
+-- CREATE TABLE amr_insight.gene_records (...) STORED AS PARQUET;
+-- SELECT gene_column, COUNT(*) AS detections
+-- FROM amr_insight.gene_records
+-- GROUP BY gene_column
+-- ORDER BY detections DESC;

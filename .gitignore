@@ -1,0 +1,33 @@
+# Virtual environments
+BDSen/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Raw/large data (keep directory placeholders)
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/external/*
+!data/external/.gitkeep
+
+# Generated outputs
+reports/outputs/*
+!reports/outputs/.gitkeep
+reports/figures/*
+!reports/figures/.gitkeep
+
+# IDE/system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

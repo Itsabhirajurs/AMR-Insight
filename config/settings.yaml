@@ -1,0 +1,18 @@
+project:
+  name: AMR-Insight
+  version: 0.1.0
+
+data:
+  raw_dir: data/raw
+  interim_dir: data/interim
+  processed_dir: data/processed
+  output_format: parquet
+
+spark:
+  app_name: AMR-Insight
+  master: local[*]
+  driver_memory: 4g
+  shuffle_partitions: 8
+
+analysis:
+  min_gene_records: 1
